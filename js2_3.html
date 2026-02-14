@@ -1,0 +1,22 @@
+<html>
+    <meta http-equiv="refresh">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <head>
+        <title>Assignment 4 JavaScript 2 Problem 3</title>
+    </head>
+    <body>
+        <div id="answer"></div>
+        <script>
+            names = "Pat, Chris, Marlon, Ferncroft, Assunta";
+            nameArray = names.split(", ");
+            //Start off the string with the <ol>
+            printHtml = "<ol>";
+            nameArray.forEach(function(name) {
+                printHtml += "<li>" + name + "</li>";
+            })
+            printHtml += "</ol>";
+            //Modify the div to have the printHtml
+            document.getElementById("answer").innerHTML = printHtml;
+        </script>
+    </body>
+</html>

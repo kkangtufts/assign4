@@ -1,0 +1,34 @@
+<html>
+    <meta http-equiv="refresh">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <head>
+        <title>Assignment 4 JavaScript 2 Problem 1</title>
+    </head>
+    <body>
+        <div id="answer"></div>
+        <script>
+            function count(inputArray, value) {
+                cnt = 0;
+                arrLength = inputArray.length;
+                // Check through all of the values in the array to see
+                // if they are less than the value
+                for (i = 0; i < arrLength; i++) {
+                    if (inputArray[i] < value) {
+                        cnt++;
+                    }
+                }
+                return cnt;
+            }
+
+            function testCount() {
+                //Hard code the array and the count values
+                numArray = [3, 55, 30, 28, 9, 12];
+                result = count(numArray, 10);
+                document.getElementById("answer").innerText = "Count: " + result + "";
+            }
+
+            //Call the function
+            testCount();
+        </script>
+    </body>
+</html>

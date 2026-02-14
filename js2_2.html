@@ -1,0 +1,18 @@
+<html>
+    <meta http-equiv="refresh">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <head>
+        <title>Assignment 4 JavaScript 2 Problem 2</title>
+    </head>
+    <body>
+        <div id="answer"></div>
+        <script>
+            inputStr = prompt("Please provide a sentence.",
+                                "The quick brown fox jumps over the lazy dog.");
+            strArray = inputStr.split(" ");
+            //Determine the number of words in the sentence
+            numWords = strArray.length;
+            document.getElementById("answer").innerText = "Number of Words: " + numWords + "";
+        </script>
+    </body>
+</html>

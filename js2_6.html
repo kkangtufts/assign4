@@ -1,0 +1,52 @@
+<html>
+    <meta http-equiv="refresh">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <head>
+        <title>Assignment 4 JavaScript 2 Problem 6</title>
+    </head>
+    <body>
+        <select id="stateList" size="10"></select><input type="button" value="Add State" onclick="addState()">
+        <div style="border: 2px solid #3e8ede;" id="chosenStates">
+            <ul id="chosenList"></ul>
+        </div>
+        <input type="button" value="Clear States" onclick="clearStates()">
+        <script>
+            //Starting states
+            startSet = ["New Hampshire", "Massachusetts", "Maine", "Vermont",
+                        "Connecticut", "Rhode Island", "New York", "New Jersey",
+                        "Pennsylvania", "Delaware"];
+
+            //Create the options
+            optionStr = "";
+            firstState = true;
+            startSet.forEach(function(stateName) {
+                //If it is the first state, then have this as selected
+                if (firstState == true) {
+                    optionStr += "<option selected>" + stateName + "</option>";
+                    firstState = false;
+                }
+                else {
+                    optionStr += "<option>" + stateName + "</option>";
+                }
+            })
+            document.getElementById("stateList").innerHTML = optionStr;
+
+            function addState() {
+                //Find the state that is currently selected
+                selIndex = document.getElementById("stateList").selectedIndex;
+                //Make sure that there is one selected
+                if (selIndex >= 0) {
+                    //Add it to the existing group
+                    existGroup = document.getElementById("chosenStates").innerHTML;
+                    document.getElementById("chosenStates").innerHTML =
+                    existGroup + "<li>" + document.getElementById("stateList").options[selIndex].value + "</li>";
+                }
+            }
+
+            function clearStates() {
+                //Clear everything away inside of the div
+                document.getElementById("chosenStates").innerHTML = "";
+            }
+        </script>
+    </body>
+</html>

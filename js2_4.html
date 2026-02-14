@@ -1,0 +1,22 @@
+<html>
+    <meta http-equiv="refresh">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <head>
+        <title>Assignment 4 JavaScript 2 Problem 4</title>
+    </head>
+    <body>
+        <form>
+            <label>Name</label><input type="text" id="userName"><br/>
+            <input type="button" value="Hello" onclick="speak('Hello')"><br/>
+            <input type="button" value="Good Bye" onclick="speak('Good Bye')"><br/>
+            <input type="button" value="Greetings" onclick="speak('Greetings')"><br/>
+        </form>
+        <div id="answer"></div>
+        <script>
+            function speak(prefix) {
+                speakStr = prefix + " " + document.getElementById("userName").value;
+                document.getElementById("answer").innerText = speakStr;
+            }
+        </script>
+    </body>
+</html>
